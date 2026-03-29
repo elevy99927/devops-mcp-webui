@@ -316,6 +316,10 @@ openwebui-k8s-bridge/
 - **Role**: The actual Kubernetes cluster being managed
 - **Access**: Through kubeconfig mounted as volume
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/elevy99927-devops-mcp-webui).
+
 ## Usage
 
 Once configured, you can ask natural language questions about your Kubernetes cluster:
